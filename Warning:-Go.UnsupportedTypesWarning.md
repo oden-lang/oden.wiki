@@ -19,5 +19,4 @@ Warning: Some definitions could not be imported from package `fmt`:
   `Fprintf` (Interfaces are not supported)
   `Fprint` (Interfaces are not supported)
   `Errorf` (Interfaces are not supported)
-...
 ```
