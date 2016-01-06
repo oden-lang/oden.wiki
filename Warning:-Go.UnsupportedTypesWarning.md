@@ -1,4 +1,14 @@
-When importing a Go package containing constructs not supported by Oden this warning will be printed. For example, when import the `fmt` package in [Oden 0.2.0-RC3](https://github.com/oden-lang/oden/releases/tag/0.2.0-RC3) the output contains:
+When importing a Go package containing constructs not supported by Oden this warning will be printed. For example, when import the `fmt` package in [Oden 0.2.0-RC3](https://github.com/oden-lang/oden/releases/tag/0.2.0-RC3):
+
+```clojure
+(pkg main)
+
+(import fmt)
+
+(def (main) (fmt.Println "omg" "it" "prints" "stuff" "again!"))
+```
+
+... the compiler output contains:
 
 ```
 Warning: Some definitions could not be imported from package `fmt`:
