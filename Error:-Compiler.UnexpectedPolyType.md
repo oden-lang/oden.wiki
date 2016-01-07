@@ -1,0 +1,1 @@
+This error is reported when the monomorphization process in Oden fails. Such behaviour is probably caused by a compiler bug and thus should be reported as [an issue](https://github.com/oden-lang/oden/issues).
